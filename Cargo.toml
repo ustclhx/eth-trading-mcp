@@ -1,0 +1,40 @@
+[package]
+name = "eth-trading-mcp"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+async-trait = "0.1"
+bytes = "1"
+chrono = { version = "0.4", features = ["serde"] }
+ethers = { version = "2", features = ["abigen", "ws", "rustls", "ipc"] }
+futures = "0.3"
+hex = "0.4"
+once_cell = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "signal", "sync", "time"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt", "env-filter", "json"] }
+url = "2"
+bigdecimal = "0.4"
+num-bigint = "0.4"
+num-traits = "0.2"
+
+
+data-encoding = "2"
+rust_decimal = { version = "1", features = ["serde", "maths"] }
+rust_decimal_macros = "1"
+
+
+dotenvy = "0.15"
+
+
+# MCP SDK (rmcp)
+rmcp = "0.8.3"
+
+
+[dev-dependencies]
+pretty_assertions = "1"
